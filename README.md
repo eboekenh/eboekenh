@@ -1,72 +1,84 @@
 # Hi, I'm Ecem 👋
 
-**Engineer | Process, Energy & Environmental Systems | Data Analytics & Digital Solutions**
+> **AI and Digitalization Focused Engineer** · RAG Systems · AI Agents · ML Pipelines · Workflow Automation  
+> Python · LangChain · LangGraph · Ollama · Gemini · Streamlit
 
-*Connecting engineering knowledge with data and technology to analyze complex systems, identify opportunities for improvement, and develop practical solutions.*
+---
 
-📍 Berlin, Germany · 🗣️ German, English & Turkish · [LinkedIn](https://www.linkedin.com/in/ecemboekenheide/)
+## 🧠 About Me
 
-## 👩‍💻 About Me
+- 🔍 I build **RAG systems**, from hybrid retrieval with local LLMs to cloud-based document chatbots
+- 🤖 I develop **AI agents and workflow automations** using LangGraph, LangChain, Make.com, and n8n
+- 🔬 I build **end-to-end ML pipelines** for classification and predictive modelling
+- 🔧 I focus on solutions with measurable business impact, automating workflows, reducing manual work, and making AI practically usable
+- 🌍 Mentor at **ReDI School of Digital Integration** teaching data science to newcomers through real projects
+- 🇩🇪 Based in Berlin | 🗣️ English · German · Turkish
 
-I am an engineer with an M.Sc. in Process, Energy and Environmental Systems Engineering from TU Berlin and over five years of professional experience. My background includes systems engineering, technical analysis, simulation, validation, and coordination of international teams.
+---
 
-Data analysis has been part of my engineering education and professional work from the beginning. I have continued to deepen my knowledge of Python, data science, and applied AI through independent projects. My goal is to **combine engineering domain knowledge with digital capabilities** to understand technical challenges, improve processes, and develop practical, data-informed solutions.
+## 🚀 Featured Projects
 
-At Expleo, I coordinated an international team of six and developed Python automation for test execution and reporting, reducing weekly manual effort by approximately **40%**. I also enjoy making technical concepts accessible to others through mentoring data science students at ReDI School and teaching mathematics.
+### 🔍 RAG & AI Systems
 
-## 📊 Featured Projects: Engineering, Analytics & Decision Support
+| Project | Description | Architecture | Tech |
+|---|---|---|---|
+| [🐼 Pandas RAG Chatbot](https://github.com/eboekenh/pandas-rag-ebokenheide) | Fully local RAG chatbot over the pandas User Guide — scrapes 23 docs, generates ~1,347 synthetic Q&A pairs, hybrid two-stage retrieval | Web scraping → synthetic Q&A generation → ChromaDB (dual store) → HybridRetriever → Ollama LLM | Python · Ollama `llama3.1:8b` · ChromaDB · LangChain · Streamlit · sentence-transformers |
+| [📄 PDF RAG Chatbot](https://github.com/eboekenh/rag-pdf-chatbot) | Upload any PDF and chat with it — FAISS-indexed semantic search with Gemini 2.5 Flash, real-time chunk processing and conversation memory | PDF → chunk (1000t/200 overlap) → Gemini embeddings → FAISS → Gemini LLM | Python · LangChain · FAISS · Gemini 2.5 Flash · Streamlit |
+| [🔬 Research Agent](https://github.com/eboekenh/research_agent) | Autonomous AI research assistant — generates structured Markdown reports with source citations and human-in-the-loop clarification | LangGraph state machine → live web search → report generation | Python · LangGraph · Ollama · Flask · CLI |
+| [📄 DocuExplorerAI](https://github.com/eboekenh/DocuExplorerAI) | Select any text in a document and get inline AI explanations — multi-provider AI with Google Search grounding, auth, and cloud persistence | React frontend → Gemini API + HuggingFace fallback → Supabase | React · Gemini · Supabase · TailwindCSS |
 
-| Project | What I worked on | Methods & tools |
-|---|---|---|
-| [⚡ Energy Consumption Analysis](https://github.com/eboekenh/Energy_Consumption_Analysis) | Analysis of hourly and seasonal consumption patterns, peaks, and relationships with temperature. Includes **synthetic demonstration data** and support for user-provided energy datasets. | Python, pandas, NumPy, Matplotlib |
-| [💧 Pump It Up: Water Pump Status Prediction](https://github.com/eboekenh/PumpPredictor) | Data preparation, feature engineering, and multi-class classification of 59,400 water points in Tanzania. Repository reports approximately **82% validation accuracy** with LightGBM. | Python, scikit-learn, Random Forest, XGBoost, LightGBM |
-| [📈 NovaTech Revenue Intelligence Dashboard (Udacity Project)](https://github.com/eboekenh/udacityproject) | Business intelligence dashboard integrating CRM, marketing, and support data into Marketing Funnel, Sales Pipeline, and Customer Health views, with natural-language exploration through an Amazon Q Topic. | AWS QuickSight, Amazon Q, data integration, dashboard design |
+### 🤖 AI Tools & Automation
 
-These are portfolio and educational projects illustrating how I work with data. They are not presented as completed industrial energy-network optimization projects.
+| Project | Description | Key Features | Tech |
+|---|---|---|---|
+| [⚙️ Job Process EngineAI](https://github.com/eboekenh/job_process_engine) | Batch CV-to-job matching and fit scoring — upload positions, get AI-powered match analysis for all of them at once | Batch profile matching · CV parsing · fit scoring via Gemini | React · Node.js · Gemini |
+| [🧠 CareerPromptAI](https://github.com/eboekenh/Careerpromptaiv2) | Enter a career goal, get tailored AI prompts with sources — export as CSV or Markdown | Tailored prompts · source citations · CSV/Markdown export | Gemini · TailwindCSS · JavaScript |
+| [🛤️ JobPath](https://github.com/eboekenh/IdeaSpark_JobPath) | IFS-informed job search platform with Kanban board, emotional check-ins, gamification badges and AI job parsing | Kanban · emotional check-ins · gamification · AI job parsing | React · TypeScript · PostgreSQL · Gemini |
+| [🧠 JobGenius](https://github.com/eboekenh/JobGenius) | Parse job requirements and get AI career-coaching insights | Job requirement parsing · AI coaching | Streamlit · HuggingFace |
+| [📝 Prompt Manager](https://github.com/eboekenh/prompt_manager) | AI prompt library with CRUD, categories and multi-user auth | CRUD · categories · multi-user auth | Streamlit · Flask · SQLite |
 
-## 🤖 Applied AI & Digital Prototypes
+### 📊 Data Analytics & Machine Learning
 
-I also explore AI-assisted workflows, information retrieval, and rapid prototyping. These projects help me test how digital technologies can support analysis, accessibility of information, and practical problem-solving.
+| Project | Description | Key Results | Tech |
+|---|---|---|---|
+| [💧 Pump It Up](https://github.com/eboekenh/PumpPredictor) | Predict water pump operational status in Tanzania — multi-class classification for social impact | **~82% accuracy** (LightGBM) | RF · XGBoost · LightGBM · Streamlit |
+| [🏠 House Price Prediction](https://github.com/eboekenh/House_Price_ML_Light_GBM) | Kaggle competition — predict residential sale prices from 80+ features | **0.126 RMSLE** (Kaggle LB) | LightGBM · GridSearchCV |
+| [🚢 Titanic Survival](https://github.com/eboekenh/Titanic_ML_Random_Forest) | Binary survival classification with feature engineering (title, family, age×class) | **82.7% accuracy** | Random Forest · GridSearchCV |
+| [🩺 Diabetes Prediction](https://github.com/eboekenh/Diabetes_Prediction_ML_CART) | Predict diabetes onset with interpretable decision trees | ~75% accuracy | CART · Scikit-learn |
+| [🎬 Movie Recommender](https://github.com/eboekenh/Movie_Recommendation_Algorithm) | Hybrid recommender: user-based + item-based collaborative filtering on MovieLens 20M | Top-10 hybrid recs | Pandas · Pearson CF |
+| [⚡ Energy Analysis](https://github.com/eboekenh/Energy_Consumption_Analysis) | Hourly energy consumption analysis with pattern detection and correlation | 4 analysis modules | Pandas · Matplotlib |
 
-| Project | Focus | Selected tools |
-|---|---|---|
-| [🐼 Pandas RAG Chatbot](https://github.com/eboekenh/pandas-rag-ebokenheide) | Local documentation assistant with hybrid retrieval over the pandas User Guide. | Python, ChromaDB, LangChain, Ollama, Streamlit |
-| [📄 PDF RAG Chatbot](https://github.com/eboekenh/rag-pdf-chatbot) | Question answering over uploaded PDF documents using semantic search. | Python, FAISS, LangChain, Gemini, Streamlit |
-| [🔬 Research Agent](https://github.com/eboekenh/research_agent) | Agent-based research workflow with source-supported reports and human-in-the-loop clarification. | Python, LangGraph, Ollama, Flask |
-| [🛤️ JobPath](https://github.com/eboekenh/IdeaSpark_JobPath) | Prototype bringing together job-search workflow management, progress tracking, and AI-assisted features. | React, TypeScript, PostgreSQL, Gemini |
+---
 
-<details>
-<summary><strong>More data science and digital projects</strong></summary>
+## 🛠️ Tech Stack
 
-### Data Analytics & Machine Learning
+**RAG & AI Systems**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat)
+![LangGraph](https://img.shields.io/badge/LangGraph-FF6B00?style=flat)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS-0078D4?style=flat)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B35?style=flat)
 
-- [House Price Prediction](https://github.com/eboekenh/House_Price_ML_Light_GBM) — Regression and feature engineering with LightGBM.
-- [Titanic Survival](https://github.com/eboekenh/Titanic_ML_Random_Forest) — Classification and feature engineering with Random Forest.
-- [Diabetes Prediction](https://github.com/eboekenh/Diabetes_Prediction_ML_CART) — Interpretable decision-tree classification.
-- [Movie Recommender](https://github.com/eboekenh/Movie_Recommendation_Algorithm) — Collaborative-filtering recommendation approaches.
+**ML & Data Science**  
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
 
-### AI Tools & Digital Applications
+**Full-Stack & Automation**  
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000?style=flat&logo=flask&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
+![Make.com](https://img.shields.io/badge/Make.com-6D00CC?style=flat)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat)
 
-- [DocuExplorerAI](https://github.com/eboekenh/DocuExplorerAI) — AI-assisted explanations for selected document text.
-- [Job Process EngineAI](https://github.com/eboekenh/job_process_engine) — Batch CV-to-job matching and fit-analysis prototype.
-- [CareerPromptAI](https://github.com/eboekenh/Careerpromptaiv2) — AI-assisted prompt generation for career goals.
-- [JobGenius](https://github.com/eboekenh/JobGenius) — Job-requirement parsing and career insights.
-- [Prompt Manager](https://github.com/eboekenh/prompt_manager) — Prompt organization and management application.
+---
 
-</details>
+## 📬 Connect
 
-## 🛠️ Skills & Tools
-
-- **Engineering:** Process, energy & environmental systems; technical systems analysis; modeling, simulation & validation; MATLAB/Simulink
-- **Data Analytics & ML:** Python, pandas, NumPy, scikit-learn, feature engineering, LightGBM, XGBoost, Matplotlib
-- **Dashboards & Prototyping:** AWS QuickSight, Streamlit, React, TypeScript
-- **Applied AI & Automation:** LangChain, LangGraph, FAISS, ChromaDB, Gemini, Ollama, Make.com, n8n
-- **Collaboration & Knowledge Transfer:** Cross-functional team coordination, client communication, technical mentoring and teaching
-
-*The tools above reflect a mix of professional experience, independent projects, and continuing learning; experience levels vary by technology.*
-
-## 🤝 Let's Connect
-
-I am interested in the intersection of **engineering, data analytics, digital solutions, and practical process improvement**, especially where technical understanding and collaboration can create useful real-world outcomes.
-
-[LinkedIn](https://www.linkedin.com/in/ecemboekenheide/) · [GitHub repositories](https://github.com/eboekenh?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ecemboekenheide-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/ecemboekenheide)
+[![GitHub](https://img.shields.io/badge/GitHub-eboekenh-181717?style=flat&logo=github&logoColor=white)](https://github.com/eboekenh)
