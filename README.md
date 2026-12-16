@@ -1,12 +1,13 @@
 # Hi, I'm Ecem 👋
 
-> **AI and Digitalization Focused Engineer** · RAG Systems · AI Agents · ML Pipelines · Workflow Automation  
+> **Engineer & AI Specialist** · Product Ownership · Requirements & Stakeholder Management  
 > Python · LangChain · LangGraph · Ollama · Gemini · Streamlit
 
 ---
 
 ## 🧠 About Me
 
+- 🎯 I take **my own products from idea to launch**: requirements, backlog, testing, release and user feedback
 - 🔍 I build **RAG systems**, from hybrid retrieval with local LLMs to cloud-based document chatbots
 - 🤖 I develop **AI agents and workflow automations** using LangGraph, LangChain, Make.com, and n8n
 - 🔬 I build **end-to-end ML pipelines** for classification and predictive modelling
@@ -17,6 +18,12 @@
 ---
 
 ## 🚀 Featured Projects
+
+### 🎯 Product Ownership
+
+| Project | Description | Product Work | Tech |
+|---|---|---|---|
+| [🌷 Career Garden](https://github.com/eboekenh/career-garden) ([live demo](https://eboekenh.github.io/career-garden/)) | Bilingual (EN/DE) workspace for career orientation and job search | Scope · acceptance criteria · backlog · test plan · change based on user feedback | HTML · CSS · JavaScript · Playwright · GitHub Actions |
 
 ### 🔍 RAG & AI Systems
 
