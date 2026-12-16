@@ -48,7 +48,7 @@
 
 | Project | Description | Key Results | Tech |
 |---|---|---|---|
-| [💧 Pump It Up](https://github.com/eboekenh/PumpPredictor) | Predict water pump operational status in Tanzania — multi-class classification for social impact | **~82% accuracy** (LightGBM) | RF · XGBoost · LightGBM · Streamlit |
+| [💧 Pump It Up](https://github.com/eboekenh/PumpPredictor) | Predict water pump operational status in Tanzania — multi-class classification for social impact | **79.9% accuracy** (XGBoost) | RF · XGBoost · LightGBM · Streamlit |
 | [🏠 House Price Prediction](https://github.com/eboekenh/House_Price_ML_Light_GBM) | Kaggle competition — predict residential sale prices from 80+ features | **0.126 RMSLE** (Kaggle LB) | LightGBM · GridSearchCV |
 | [🚢 Titanic Survival](https://github.com/eboekenh/Titanic_ML_Random_Forest) | Binary survival classification with feature engineering (title, family, age×class) | **82.7% accuracy** | Random Forest · GridSearchCV |
 | [🩺 Diabetes Prediction](https://github.com/eboekenh/Diabetes_Prediction_ML_CART) | Predict diabetes onset with interpretable decision trees | ~75% accuracy | CART · Scikit-learn |
