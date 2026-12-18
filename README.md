@@ -24,6 +24,8 @@
 | Project | Description | Product Work | Tech |
 |---|---|---|---|
 | [🌷 Career Garden](https://github.com/eboekenh/career-garden) ([live demo](https://eboekenh.github.io/career-garden/)) | Bilingual (EN/DE) workspace for career orientation and job search | Scope · acceptance criteria · backlog · test plan · change based on user feedback | HTML · CSS · JavaScript · Playwright · GitHub Actions |
+| 🗂️ Feedback to Backlog Agent (repository opens soon) | Agentic workflow that turns user feedback into backlog drafts; a person approves every item | User stories · acceptance criteria · backlog · evaluation with a baseline | Python · LangGraph · Streamlit · pytest · GitHub Actions |
+| 🕵️ Mathe 6 Detektivbuch (public demo opens soon) | Interactive grade 6 maths workbook in German, told as a detective story and used in my tutoring | User stories · acceptance criteria · backlog | HTML · CSS · JavaScript · Playwright |
 
 ### 🔍 RAG & AI Systems
 
