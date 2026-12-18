@@ -25,6 +25,7 @@
 |---|---|---|---|
 | [🌷 Career Garden](https://github.com/eboekenh/career-garden) ([live demo](https://eboekenh.github.io/career-garden/)) | Bilingual (EN/DE) workspace for career orientation and job search | Scope · acceptance criteria · backlog · test plan · change based on user feedback | HTML · CSS · JavaScript · Playwright · GitHub Actions |
 | 🗂️ Feedback to Backlog Agent (repository opens soon) | Agentic workflow that turns user feedback into backlog drafts; a person approves every item | User stories · acceptance criteria · backlog · evaluation with a baseline | Python · LangGraph · Streamlit · pytest · GitHub Actions |
+| 🗺️ Ürün Yol Haritası / Product Roadmap ([live demo](https://urun-yol-haritasi.netlify.app/)) | Roadmap app in Turkish and German that takes several products from idea to launch, with a decision journal and backup | Product decisions with trade-offs · scope limits · data stays in the browser | HTML · CSS · JavaScript · Node tests · GitHub Actions |
 | 🕵️ Mathe 6 Detektivbuch (public demo opens soon) | Interactive grade 6 maths workbook in German, told as a detective story and used in my tutoring | User stories · acceptance criteria · backlog | HTML · CSS · JavaScript · Playwright |
 
 ### 🔍 RAG & AI Systems
@@ -34,7 +35,7 @@
 | [🐼 Pandas RAG Chatbot](https://github.com/eboekenh/pandas-rag-ebokenheide) | Fully local RAG chatbot over the pandas User Guide — scrapes 23 docs, generates ~1,347 synthetic Q&A pairs, hybrid two-stage retrieval | Web scraping → synthetic Q&A generation → ChromaDB (dual store) → HybridRetriever → Ollama LLM | Python · Ollama `llama3.1:8b` · ChromaDB · LangChain · Streamlit · sentence-transformers |
 | [📄 PDF RAG Chatbot](https://github.com/eboekenh/rag-pdf-chatbot) | Upload any PDF and chat with it — FAISS-indexed semantic search with Gemini 2.5 Flash, real-time chunk processing and conversation memory | PDF → chunk (1000t/200 overlap) → Gemini embeddings → FAISS → Gemini LLM | Python · LangChain · FAISS · Gemini 2.5 Flash · Streamlit |
 | [🔬 Research Agent](https://github.com/eboekenh/research_agent) | Autonomous AI research assistant — generates structured Markdown reports with source citations and human-in-the-loop clarification | LangGraph state machine → live web search → report generation | Python · LangGraph · Ollama · Flask · CLI |
-| [📄 DocuExplorerAI](https://github.com/eboekenh/DocuExplorerAI) | Select any text in a document and get inline AI explanations — multi-provider AI with Google Search grounding, auth, and cloud persistence | React frontend → Gemini API + HuggingFace fallback → Supabase | React · Gemini · Supabase · TailwindCSS |
+| [📄 DocuExplorerAI](https://github.com/eboekenh/DocuExplorerAI) ([live demo](https://docuexplorerai.netlify.app/)) | Select any text in a document and get an AI explanation right beside it, with your own Gemini key; sign in and saving are optional | React frontend → Gemini API with Google Search grounding; Supabase for auth and saving | React · Gemini · Supabase · TailwindCSS |
 
 ### 🤖 AI Tools & Automation
 
