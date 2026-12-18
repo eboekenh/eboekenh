@@ -26,7 +26,8 @@
 | [🌷 Career Garden](https://github.com/eboekenh/career-garden) ([live demo](https://eboekenh.github.io/career-garden/)) | Bilingual (EN/DE) workspace for career orientation and job search | Scope · acceptance criteria · backlog · test plan · change based on user feedback | HTML · CSS · JavaScript · Playwright · GitHub Actions |
 | 🗂️ Feedback to Backlog Agent (repository opens soon) | Agentic workflow that turns user feedback into backlog drafts; a person approves every item | User stories · acceptance criteria · backlog · evaluation with a baseline | Python · LangGraph · Streamlit · pytest · GitHub Actions |
 | 🗺️ Ürün Yol Haritası / Product Roadmap ([live demo](https://urun-yol-haritasi.netlify.app/)) | Roadmap app in Turkish and German that takes several products from idea to launch, with a decision journal and backup | Product decisions with trade-offs · scope limits · data stays in the browser | HTML · CSS · JavaScript · Node tests · GitHub Actions |
-| 🕵️ Mathe 6 Detektivbuch (public demo opens soon) | Interactive grade 6 maths workbook in German, told as a detective story and used in my tutoring | User stories · acceptance criteria · backlog | HTML · CSS · JavaScript · Playwright |
+| 🔢 Dört İşlem Dedektifi ([live demo](https://dort-islem.netlify.app/)) | The four operations step by step, as written in Turkey, Germany or England, in three languages; first version, content review still open | Product brief · user stories · assumptions to test | HTML · CSS · JavaScript · Node tests · GitHub Actions |
+| [🕵️ Mathe 6 Detektivbuch](https://github.com/eboekenh/mathe-6-detektivbuch) ([live demo](https://eboekenh.github.io/mathe-6-detektivbuch/)) | Interactive grade 6 maths workbook in German, told as a detective story and used in my tutoring | User stories · acceptance criteria · backlog | HTML · CSS · JavaScript · Playwright |
 
 ### 🔍 RAG & AI Systems
 
