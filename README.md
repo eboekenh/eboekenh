@@ -41,7 +41,7 @@
 | Project | Description | Key Features | Tech |
 |---|---|---|---|
 | [⚙️ Job Process EngineAI](https://github.com/eboekenh/job_process_engine) | Batch CV-to-job matching and fit scoring — upload positions, get AI-powered match analysis for all of them at once | Batch profile matching · CV parsing · fit scoring via Gemini | React · Node.js · Gemini |
-| [🧠 CareerPromptAI](https://github.com/eboekenh/Careerpromptaiv2) | Enter a career goal, get tailored AI prompts with sources — export as CSV or Markdown | Tailored prompts · source citations · CSV/Markdown export | Gemini · TailwindCSS · JavaScript |
+| [🧠 BestPromptAI](https://github.com/eboekenh/Careerpromptaiv2) ([live demo](https://careerpromptaiv2.netlify.app/)) | Describe what you want to do and get tailored ChatGPT prompts in English or Turkish, with your own Gemini key | Tailored prompts · links to explore similar ones · CSV/Markdown export | Gemini · TailwindCSS · JavaScript |
 | [🛤️ JobPath](https://github.com/eboekenh/IdeaSpark_JobPath) | IFS-informed job search platform with Kanban board, emotional check-ins, gamification badges and AI job parsing | Kanban · emotional check-ins · gamification · AI job parsing | React · TypeScript · PostgreSQL · Gemini |
 | [🧠 JobGenius](https://github.com/eboekenh/JobGenius) | Parse job requirements and get AI career-coaching insights | Job requirement parsing · AI coaching | Streamlit · HuggingFace |
 | [📝 Prompt Manager](https://github.com/eboekenh/prompt_manager) | AI prompt library with CRUD, categories and multi-user auth | CRUD · categories · multi-user auth | Streamlit · Flask · SQLite |
