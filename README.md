@@ -33,9 +33,9 @@
 
 | Project | Description | Architecture | Tech |
 |---|---|---|---|
-| [🐼 Pandas RAG Chatbot](https://github.com/eboekenh/pandas-rag-ebokenheide) | Fully local RAG chatbot over the pandas User Guide — scrapes 23 docs, generates ~1,347 synthetic Q&A pairs, hybrid two-stage retrieval | Web scraping → synthetic Q&A generation → ChromaDB (dual store) → HybridRetriever → Ollama LLM | Python · Ollama `llama3.1:8b` · ChromaDB · LangChain · Streamlit · sentence-transformers |
-| [📄 PDF RAG Chatbot](https://github.com/eboekenh/rag-pdf-chatbot) | Upload any PDF and chat with it — FAISS-indexed semantic search with Gemini 2.5 Flash, real-time chunk processing and conversation memory | PDF → chunk (1000t/200 overlap) → Gemini embeddings → FAISS → Gemini LLM | Python · LangChain · FAISS · Gemini 2.5 Flash · Streamlit |
-| [🔬 Research Agent](https://github.com/eboekenh/research_agent) | Autonomous AI research assistant — generates structured Markdown reports with source citations and human-in-the-loop clarification | LangGraph state machine → live web search → report generation | Python · LangGraph · Ollama · Flask · CLI |
+| [🐼 Pandas RAG Chatbot](https://github.com/eboekenh/pandas-rag-ebokenheide) ([live demo](https://ecems-pandas-rag-chatbot.streamlit.app)) | Fully local RAG chatbot over the pandas User Guide — scrapes 23 docs, generates ~1,347 synthetic Q&A pairs, hybrid two-stage retrieval | Web scraping → synthetic Q&A generation → ChromaDB (dual store) → HybridRetriever → Ollama LLM | Python · Ollama `llama3.1:8b` · ChromaDB · LangChain · Streamlit · sentence-transformers |
+| [📄 PDF RAG Chatbot](https://github.com/eboekenh/rag-pdf-chatbot) ([live demo](https://ecems-pdf-chatbot.streamlit.app)) | Upload any PDF and chat with it — FAISS-indexed semantic search with Gemini 2.5 Flash, real-time chunk processing and conversation memory | PDF → chunk (1000t/200 overlap) → Gemini embeddings → FAISS → Gemini LLM | Python · LangChain · FAISS · Gemini 2.5 Flash · Streamlit |
+| [🔬 Research Agent](https://github.com/eboekenh/research_agent) ([live demo](https://ecems-research-agent.streamlit.app)) | Autonomous AI research assistant — generates structured Markdown reports with source citations and human-in-the-loop clarification | LangGraph state machine → live web search → report generation | Python · LangGraph · Ollama · Flask · CLI |
 | [📄 DocuExplorerAI](https://github.com/eboekenh/DocuExplorerAI) ([live demo](https://docuexplorerai.netlify.app/)) | Select any text in a document and get an AI explanation right beside it, with your own Gemini key; sign in and saving are optional | React frontend → Gemini API with Google Search grounding; Supabase for auth and saving | React · Gemini · Supabase · TailwindCSS |
 
 ### 🤖 AI Tools & Automation
@@ -51,12 +51,12 @@
 
 | Project | Description | Key Results | Tech |
 |---|---|---|---|
-| [💧 Pump It Up](https://github.com/eboekenh/PumpPredictor) | Predict water pump operational status in Tanzania — multi-class classification for social impact | **79.9% accuracy** (XGBoost) | RF · XGBoost · LightGBM · Streamlit |
+| [💧 Pump It Up](https://github.com/eboekenh/PumpPredictor) ([live demo](https://pumppredictor-tanzania.streamlit.app)) | Predict water pump operational status in Tanzania — multi-class classification for social impact | **79.9% accuracy** (XGBoost) | RF · XGBoost · LightGBM · Streamlit |
 | [🏠 House Price Prediction](https://github.com/eboekenh/House_Price_ML_Light_GBM) | Kaggle competition — predict residential sale prices from 80+ features | **0.126 RMSLE** (Kaggle LB) | LightGBM · GridSearchCV |
 | [🚢 Titanic Survival](https://github.com/eboekenh/Titanic_ML_Random_Forest) | Binary survival classification with feature engineering (title, family, age×class) | **82.7% accuracy** | Random Forest · GridSearchCV |
 | [🩺 Diabetes Prediction](https://github.com/eboekenh/Diabetes_Prediction_ML_CART) | Predict diabetes onset with interpretable decision trees | ~75% accuracy | CART · Scikit-learn |
 | [🎬 Movie Recommender](https://github.com/eboekenh/Movie_Recommendation_Algorithm) | Hybrid recommender: user-based + item-based collaborative filtering on MovieLens 20M | Top-10 hybrid recs | Pandas · Pearson CF |
-| [⚡ Energy Analysis](https://github.com/eboekenh/Energy_Consumption_Analysis) | Hourly energy consumption analysis with pattern detection and correlation | 4 analysis modules | Pandas · Matplotlib |
+| [⚡ Energy Analysis](https://github.com/eboekenh/Energy_Consumption_Analysis) ([live demo](https://ecems-energy-analysis.streamlit.app)) | Hourly energy consumption analysis with pattern detection and correlation | 4 analysis modules | Pandas · Matplotlib |
 
 ---
 
