@@ -1,6 +1,6 @@
 # Hi, I'm Ecem 👋
 
-> **Engineer & AI Specialist** · Product Ownership · Requirements & Stakeholder Management  
+> **Digital Product Development** · Applied AI · Requirements Engineering & Stakeholder Management  
 > Python · LangChain · LangGraph · Ollama · Gemini · Streamlit
 
 ---
