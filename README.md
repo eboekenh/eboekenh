@@ -8,6 +8,7 @@
 ## 🧠 About Me
 
 - 🎯 I take **my own products from idea to launch**: requirements, backlog, testing, release and user feedback
+- ⚡ I **prototype with AI tools** (ChatGPT, Claude) and check the results with acceptance criteria and automated tests
 - 🔍 I build **RAG systems**, from hybrid retrieval with local LLMs to cloud-based document chatbots
 - 🤖 I develop **AI agents and workflow automations** using LangGraph, LangChain, Make.com, and n8n
 - 🔬 I build **end-to-end ML pipelines** for classification and predictive modelling
@@ -75,6 +76,10 @@
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
+
+**AI Tools for Prototyping**  
+![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?style=flat)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat)
 
 **Full-Stack & Automation**  
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
