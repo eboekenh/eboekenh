@@ -20,6 +20,8 @@
 
 ## 🚀 Featured Projects
 
+> **Note on the live demos:** Demos on `streamlit.app` go to sleep after 12 hours without visitors. If you see the sleep screen, click **"Yes, get this app back up!"** and the demo opens after a short wait.
+
 ### 🎯 Product Ownership
 
 | Project | Description | Product Work | Tech |
