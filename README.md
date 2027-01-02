@@ -43,13 +43,13 @@ From systems engineering to digital product development.
 | Project | What it does |
 |---|---|
 | 🎤 **[Die Brüche-Show](https://github.com/eboekenh/fractions-self-check)** · [live demo](https://eboekenh.github.io/fractions-self-check/) | Self-check for fractions with 16 tasks and feedback on the method |
-| 🔢 **[Rechen-Detektive](https://github.com/eboekenh/dort-islem)** · [live demo](https://dort-islem.netlify.app/) | Written arithmetic as it is taught in Germany, Turkey or England |
+| 🔢 **[Rechen-Detektive](https://github.com/eboekenh/dort-islem)** · [live demo](https://rechen-detektive.netlify.app/) | Written arithmetic as it is taught in Germany, Turkey or England |
 | 🕵️ **[Teilbarkeits-Detektive](https://github.com/eboekenh/teilbarkeitsdetektive)** · [live demo](https://dieteilbarkeitsdetektiven.netlify.app) | Maths game on divisibility for grade 6, with reference and quiz |
 | ✖️ **[Einmaleins-Trainer](https://github.com/eboekenh/carpimtablosu)** · [live demo](https://einmaleinsde.netlify.app) | Multiplication table: look, practise or race against the clock |
 | ➗ **[Teilbarkeit und Primzahlen](https://github.com/eboekenh/Teilbarkeit)** · [live demo](https://teilbarkeit.netlify.app) | Short explanations and exercises on factors, primes, GCD and LCM |
-| 🔤 **[DeutschABC](https://github.com/eboekenh/almancaalfabe)** · [live demo](https://almancaalfabe.netlify.app) | Interactive German alphabet for Turkish speakers |
+| 🔤 **[DeutschABC](https://github.com/eboekenh/almancaalfabe)** · [live demo](https://deutsch-abc.netlify.app) | Interactive German alphabet for Turkish speakers |
 | 🎙️ **[Deutsch Imitator](https://github.com/eboekenh/Deutsch-Shadowing)** · [live demo](https://deutschimitatorwunder.netlify.app) | German pronunciation with realistic texts and listening exercises |
-| 📝 **[Deutsch Adjektiv](https://github.com/eboekenh/almancasifatcekim)** · [live demo](https://almancasifatcekim.netlify.app) | Tables, rules and exercises for adjective endings |
+| 📝 **[Deutsch Adjektiv](https://github.com/eboekenh/almancasifatcekim)** · [live demo](https://deutsch-adjektiv.netlify.app) | Tables, rules and exercises for adjective endings |
 | 💬 **[DeutschMeister](https://github.com/eboekenh/Deutschmeister)** · [live demo](https://deutschmeisterr.netlify.app) | Dialogues for everyday life and work, levels B1 to C2 |
 
 **From feedback to fix:** on another device the German apps read their words with an English voice. The cause was the voice installed on that device. All four apps now include their own German voice.
@@ -74,7 +74,7 @@ From systems engineering to digital product development.
 
 **Productivity and personal finance**
 
-- [My routines](https://github.com/eboekenh/sabah-akisim) ([live demo](https://sabah-akisim.netlify.app)) · [TaskMato](https://github.com/eboekenh/taskmato) ([live demo](https://taskmatoflow.netlify.app)) · [Packing assistant](https://github.com/eboekenh/kolaybavul) ([live demo](https://kolaybavul.netlify.app)) · [Wohlfühlzimmer](https://github.com/eboekenh/wohlfuehlzimmer) ([live demo](https://mellow-axolotl-dd8874.netlify.app))
+- [My routines](https://github.com/eboekenh/sabah-akisim) ([live demo](https://meineroutinen.netlify.app)) · [TaskMato](https://github.com/eboekenh/taskmato) ([live demo](https://taskmatoflow.netlify.app)) · [Packing assistant](https://github.com/eboekenh/kolaybavul) ([live demo](https://kofferhilfe.netlify.app)) · [Wohlfühlzimmer](https://github.com/eboekenh/wohlfuehlzimmer) ([live demo](https://wohlfuehlzimmer.netlify.app))
 - [Budget compass](https://github.com/eboekenh/butcepusulam) · [SubManager](https://github.com/eboekenh/Subscription-Manager) ([live demo](https://abonnement-manager.netlify.app))
 
 ---
