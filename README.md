@@ -34,7 +34,7 @@ From systems engineering to digital product development.
 | 🌷 **[Career Garden](https://github.com/eboekenh/career-garden)** · [live demo](https://eboekenh.github.io/career-garden/) | Brings job offers, applications and mentoring notes together for people who are reorienting their career. German and English. | Scope, acceptance criteria, backlog, test plan, change based on user feedback |
 | 🗂️ **[Feedback to Backlog Agent](https://github.com/eboekenh/feedback-to-backlog-agent)** | Structures user feedback and turns it into backlog drafts. A person approves every item. | User stories, acceptance criteria, evaluation with a baseline |
 | 📊 **[NovaTech Revenue Intelligence](https://github.com/eboekenh/novatech-revenue-dashboard)** · [live demo](https://eboekenh.github.io/novatech-revenue-dashboard/) | Marketing, sales and customer service of a fictional company in one view. Built with Amazon QuickSight and Amazon Q. | Findings, decisions and checks against the source data |
-| 🗺️ **[Product Roadmap](https://github.com/eboekenh/urun-yol-haritasi)** · [live demo](https://urun-yol-haritasi.netlify.app/) | Takes several products through six phases from idea to launch and records decisions. | Trade-offs, scope limits, data stays in the browser |
+| 🗺️ **[Product Roadmap](https://github.com/eboekenh/urun-yol-haritasi)** · [live demo](https://produkt-roadmap.netlify.app/) | Takes several products through six phases from idea to launch and records decisions. | Trade-offs, scope limits, data stays in the browser |
 
 ---
 
