@@ -4,8 +4,6 @@
 
 **Digital Product Development · Applied AI · Requirements Engineering**
 
-I combine technical understanding and experience in requirements engineering with AI-assisted product development. My focus: understand what users need, try out solutions quickly, ensure quality and create real value.
-
 📍 Berlin · 🗣️ German, English, Turkish
 
 ---
