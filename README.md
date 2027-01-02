@@ -81,7 +81,7 @@ From systems engineering to digital product development.
 
 ## Tools
 
-**Product:** user stories, acceptance criteria, backlog, test plans, prototyping with ChatGPT, Claude, Lovable and Replit
+**Product:** user stories, acceptance criteria, backlog, test plans, prototyping with ChatGPT, Claude, Replit and Gemini Canvas
 
 **AI and data:** Python, LangChain, LangGraph, Ollama, Gemini, FAISS, ChromaDB, scikit-learn, XGBoost, pandas, Streamlit
 
